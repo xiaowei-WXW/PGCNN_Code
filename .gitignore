@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/model.py
+!/data.py
+!/preprocess.py
+!/train.py
+!/predict.py
+!/utils.py
+!/environment.yml
+!/environment-win64.lock
+!/FILE_SHA256.json
+!/configs/
+!/configs/config.yaml

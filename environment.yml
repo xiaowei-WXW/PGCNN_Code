@@ -1,0 +1,25 @@
+name: pgcnn-paper
+channels:
+- pytorch
+- conda-forge
+- defaults
+dependencies:
+- cpuonly=2.0=0
+- intel-openmp=2023.1.0=h59b6b97_46320
+- joblib=1.4.2=py311haa95532_0
+- mkl=2023.1.0=h6b88ed4_46358
+- mkl-service=2.4.0=py311h2bbff1b_1
+- numpy=1.26.4=py311hdab7c0b_0
+- numpy-base=1.26.4=py311hd01c5d8_0
+- opencv=4.10.0=py311h66e330a_0
+- pandas=2.2.2=py311hea22821_0
+- pillow=10.4.0=py311h827c3e9_0
+- psutil=6.0.0=py311he736701_0
+- python=3.11.7=he1021f5_0
+- pytorch=2.4.0=py3.11_cpu_0
+- pytorch-mutex=1.0=cpu
+- pyyaml=6.0.1=py311h2bbff1b_0
+- scikit-learn=1.5.1=py311hea22821_0
+- scipy=1.13.1=py311h9f229c6_0
+- threadpoolctl=3.5.0=py311h746a85d_0
+- torchvision=0.19.0=py311_cpu

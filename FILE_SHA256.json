@@ -1,0 +1,62 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 70,
+    "sha256": "482dfc0d7c33965bac34b02976009cda164e821ab8d44900a26dc9a0f8d11170"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 211,
+    "sha256": "30dfaa187cf51d8fb8f3ecf90faedd831d3c111889bbd1f0091e5a9a2b60e025"
+  },
+  {
+    "path": "README.md",
+    "bytes": 5988,
+    "sha256": "7baba2b00df13a963c559e31ea62ff2d509529254008e690edff1a72744565fe"
+  },
+  {
+    "path": "configs/config.yaml",
+    "bytes": 7569,
+    "sha256": "ec51066b0ad4d2f486dfbe255d71f51bf43107accd482266bd684aa71f41de35"
+  },
+  {
+    "path": "data.py",
+    "bytes": 4778,
+    "sha256": "ff085dc8e307cefa643463bdb31bfb487675779000ee2f4bdd6bfd3935dfbc1d"
+  },
+  {
+    "path": "environment-win64.lock",
+    "bytes": 17937,
+    "sha256": "69e70ffcd27fc78d3748e9624190c0c9ce719cb2b6891179fd04f1082e6ade02"
+  },
+  {
+    "path": "environment.yml",
+    "bytes": 670,
+    "sha256": "55c4a2497cf27ed879c7dd4e21555c76e006fd7d0e778c7cfbc56600cf295b49"
+  },
+  {
+    "path": "model.py",
+    "bytes": 4253,
+    "sha256": "03d183d9649dfddb97e9046061aaadd30cdff443c284e2247a6853be73e7be70"
+  },
+  {
+    "path": "predict.py",
+    "bytes": 6430,
+    "sha256": "ff1e8f2433c8d0dc899d4f1ae1896b09be6f4f04e0600cdc7b72ade62ce91fcd"
+  },
+  {
+    "path": "preprocess.py",
+    "bytes": 1298,
+    "sha256": "0cc8d89a0f0f968374f2a88bfd47db51d87226c6f51050d16b51621c145aff72"
+  },
+  {
+    "path": "train.py",
+    "bytes": 10589,
+    "sha256": "164ac4ccd43214ed7d03dd64748b5820afe4a51d14e4f0d3c2759aaca17bbf17"
+  },
+  {
+    "path": "utils.py",
+    "bytes": 3772,
+    "sha256": "673da8827c959a1395e8190e8f14cd07e8fcb911a15fc07b95fecfa032c8d89c"
+  }
+]

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.npz -text
+*.npy -text
+*.pth -text
+*.joblib -text
